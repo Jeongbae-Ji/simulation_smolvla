@@ -1,0 +1,13 @@
+1조 최종 모델 평가 명령어
+
+최종 모델: SmolVLA (lerobot/smolvla_base에서 시작), 오라클 시범 500개, 50,000 step 학습
+추론 설정 변경 없음 (--n-action-steps 등 기본값 그대로)
+
+1) 가중치 받기 (Hugging Face Hub: https://huggingface.co/jibaejeong/rby1-smolvla-50k, lerobot-arena 환경에서 실행)
+hf download jibaejeong/rby1-smolvla-50k --local-dir ~/vla_lab_runs/smolvla_50k/checkpoints/050000/pretrained_model
+
+2) 평가 (lightwheel_rby1_transfer 폴더에서 실행)
+cd ~/lightwheel_rby1_transfer
+./vla_lab/eval_smolvla.sh \
+    --policy-path ~/vla_lab_runs/smolvla_50k/checkpoints/050000/pretrained_model \
+    --output ~/vla_lab_runs/eval_team1_final

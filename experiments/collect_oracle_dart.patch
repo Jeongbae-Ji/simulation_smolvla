@@ -1,0 +1,54 @@
+diff --git a/vla_lab/scripts/collect_oracle.py b/vla_lab/scripts/collect_oracle.py
+index 4b1b33b..d813cf5 100644
+--- a/vla_lab/scripts/collect_oracle.py
++++ b/vla_lab/scripts/collect_oracle.py
+@@ -36,6 +36,13 @@ p.add_argument("--video", type=Path, help="front-camera mp4 of the first saved d
+ p.add_argument("--video-all", type=Path, help="(debug) folder: front-camera mp4 of every attempt")
+ p.add_argument("--video-camera", choices=["front", "head", "grid"], default="front", help="camera for --video/--video-all (grid: front + head + wrists)")
+ p.add_argument("--dry-run", action="store_true", help="(debug) do not save raw episodes")
++p.add_argument("--action-noise", type=float, default=0.0,
++               help="DART: std (rad) of temporally correlated noise added to the EXECUTED arm joint targets only; "
++                    "the recorded action stays the clean oracle action (default 0 = original behaviour)")
++p.add_argument("--noise-corr", type=float, default=0.9, help="AR(1) step-to-step correlation of --action-noise")
++p.add_argument("--noise-only-approach", action="store_true",
++               help="inject --action-noise only while the oracle stage ends with 'approach' (free-space reach); "
++                    "elsewhere the noise decays to 0 so pregrasp/grasp/pull/carry run clean and the oracle corrects")
+ a = p.parse_args()
+ a.max_attempts = a.max_attempts or 3 * a.num_demos
+ output = (a.output or paths.DATASETS / "vla_lab" / a.task / "oracle").expanduser().resolve()
+@@ -74,7 +81,9 @@ for ep in rawroot.glob("episode-*/episode.json"):
+     if json.loads(ep.read_text())["task"] != a.task:
+         p.error(f"{rawroot} holds episodes of another task")
+ metadata = env.recorder_metadata(extra={"oracle": {"script": "vla_lab/scripts/oracle.py", "joint_speed": a.joint_speed,
+-                                                   "recovery": "none (first try only)"}})
++                                                   "recovery": "none (first try only)",
++                                                   "action_noise": a.action_noise, "noise_corr": a.noise_corr,
++                                                   "noise_only_approach": a.noise_only_approach}})
+ rec = EpisodeRecorder(rawroot, metadata)
+ saved = sum(1 for r in previous if r["saved"])
+ seed = (previous[-1]["seed"] + 1) if previous else a.seed_start
+@@ -116,6 +125,9 @@ def run_attempt(seed, record, writer):
+     if record:
+         rec.start(env.initial_state())
+     frames = 0
++    rng = np.random.default_rng(10_000 + seed)  # DART noise, reproducible per layout seed
++    arm = np.r_[env.arms["left"], env.arms["right"]]
++    noise = np.zeros(len(arm))
+     while True:
+         env.success.update()
+         q = env.get_q()
+@@ -139,7 +151,13 @@ def run_attempt(seed, record, writer):
+         if writer is not None:
+             writer.frame(view_image(images if record else None), f"{a.task} seed {seed} | t={env.time:5.1f}s | {oracle.stage}"
+                          + (" | success_original" if done else ""))
+-        env.apply(act)
++        exec_act = act
++        if a.action_noise > 0:  # DART: perturb only what is executed; `act` above was recorded clean
++            sigma = a.action_noise if (not a.noise_only_approach or oracle.stage.endswith("approach")) else 0.0
++            noise = a.noise_corr * noise + np.sqrt(1 - a.noise_corr ** 2) * sigma * rng.standard_normal(len(arm))
++            exec_act = act.copy()
++            exec_act[arm] += noise
++        env.apply(exec_act)
+         for pair, imp in env.self_contact.items():
+             if pair not in FINGER_PAIRS:
+                 c = self_contacts.setdefault(pair, [0, 0.0, frames])

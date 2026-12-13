@@ -1,0 +1,36 @@
+{
+  "tasks": [
+    {
+      "task": "T4",
+      "successes": 14,
+      "episodes": 50,
+      "rate": 0.28,
+      "ci95": [
+        0.16231060070717523,
+        0.42490535701610876
+      ],
+      "wall_minutes": 28.4,
+      "videos": {
+        "success": "T4_success_seed100004.mp4",
+        "failure": "T4_failure_seed100000.mp4"
+      }
+    },
+    {
+      "task": "T7",
+      "successes": 0,
+      "episodes": 50,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.07112173646419764
+      ],
+      "wall_minutes": 143.5,
+      "videos": {
+        "success": null,
+        "failure": "T7_failure_seed100000.mp4"
+      }
+    }
+  ],
+  "macro_average": 0.14,
+  "eval_minutes": 171.9
+}

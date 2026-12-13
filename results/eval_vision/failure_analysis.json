@@ -1,0 +1,1064 @@
+{
+  "table": [
+    {
+      "task": "T1",
+      "episodes": 50,
+      "failures": 0,
+      "approach": 0,
+      "grasp": 0,
+      "transport": 0,
+      "place": 0,
+      "timeout": 0,
+      "videos": {
+        "success": "T1_success_seed100000.mp4",
+        "failure": null
+      }
+    },
+    {
+      "task": "T2",
+      "episodes": 50,
+      "failures": 1,
+      "approach": 0,
+      "grasp": 1,
+      "transport": 0,
+      "place": 0,
+      "timeout": 0,
+      "videos": {
+        "success": "T2_success_seed100000.mp4",
+        "failure": "T2_failure_seed100046.mp4"
+      }
+    },
+    {
+      "task": "T3",
+      "episodes": 50,
+      "failures": 24,
+      "approach": 1,
+      "grasp": 14,
+      "transport": 8,
+      "place": 0,
+      "timeout": 1,
+      "videos": {
+        "success": "T3_success_seed100001.mp4",
+        "failure": "T3_failure_seed100000.mp4"
+      }
+    },
+    {
+      "task": "T4",
+      "episodes": 50,
+      "failures": 0,
+      "approach": 0,
+      "grasp": 0,
+      "transport": 0,
+      "place": 0,
+      "timeout": 0,
+      "videos": {
+        "success": "T4_success_seed100000.mp4",
+        "failure": null
+      }
+    },
+    {
+      "task": "T5",
+      "episodes": 50,
+      "failures": 0,
+      "approach": 0,
+      "grasp": 0,
+      "transport": 0,
+      "place": 0,
+      "timeout": 0,
+      "videos": {
+        "success": "T5_success_seed100000.mp4",
+        "failure": null
+      }
+    },
+    {
+      "task": "T6",
+      "episodes": 50,
+      "failures": 3,
+      "approach": 0,
+      "grasp": 0,
+      "transport": 0,
+      "place": 3,
+      "timeout": 0,
+      "videos": {
+        "success": "T6_success_seed100000.mp4",
+        "failure": "T6_failure_seed100032.mp4"
+      }
+    },
+    {
+      "task": "T7",
+      "episodes": 50,
+      "failures": 41,
+      "approach": 8,
+      "grasp": 2,
+      "transport": 1,
+      "place": 30,
+      "timeout": 0,
+      "videos": {
+        "success": "T7_success_seed100006.mp4",
+        "failure": "T7_failure_seed100000.mp4"
+      }
+    },
+    {
+      "task": "T8",
+      "episodes": 50,
+      "failures": 50,
+      "approach": 33,
+      "grasp": 16,
+      "transport": 0,
+      "place": 1,
+      "timeout": 0,
+      "videos": {
+        "success": null,
+        "failure": "T8_failure_seed100000.mp4"
+      }
+    },
+    {
+      "task": "T9",
+      "episodes": 50,
+      "failures": 32,
+      "approach": 0,
+      "grasp": 0,
+      "transport": 4,
+      "place": 28,
+      "timeout": 0,
+      "videos": {
+        "success": "T9_success_seed100003.mp4",
+        "failure": "T9_failure_seed100000.mp4"
+      }
+    },
+    {
+      "task": "T10",
+      "episodes": 50,
+      "failures": 2,
+      "approach": 1,
+      "grasp": 1,
+      "transport": 0,
+      "place": 0,
+      "timeout": 0,
+      "videos": {
+        "success": "T10_success_seed100000.mp4",
+        "failure": "T10_failure_seed100012.mp4"
+      }
+    }
+  ],
+  "episodes": [
+    {
+      "task": "T2",
+      "seed": 100046,
+      "stage": "grasp",
+      "why": "bowl: never lifted (max lift 0.024 m, pushed 0.13 m)"
+    },
+    {
+      "task": "T3",
+      "seed": 100000,
+      "stage": "transport",
+      "why": "ketchup: lifted but ends 0.246 m from the goal"
+    },
+    {
+      "task": "T3",
+      "seed": 100002,
+      "stage": "grasp",
+      "why": "ketchup: never lifted (max lift 0.007 m, pushed 0.13 m)"
+    },
+    {
+      "task": "T3",
+      "seed": 100004,
+      "stage": "grasp",
+      "why": "ketchup: never lifted (max lift 0.007 m, pushed 0.08 m)"
+    },
+    {
+      "task": "T3",
+      "seed": 100007,
+      "stage": "transport",
+      "why": "ketchup: lifted but ends 0.497 m from the goal (fell off the table)"
+    },
+    {
+      "task": "T3",
+      "seed": 100009,
+      "stage": "transport",
+      "why": "ketchup: lifted but ends 0.199 m from the goal"
+    },
+    {
+      "task": "T3",
+      "seed": 100010,
+      "stage": "grasp",
+      "why": "ketchup: never lifted (max lift 0.002 m)"
+    },
+    {
+      "task": "T3",
+      "seed": 100013,
+      "stage": "transport",
+      "why": "ketchup: lifted but ends 0.164 m from the goal"
+    },
+    {
+      "task": "T3",
+      "seed": 100015,
+      "stage": "grasp",
+      "why": "ketchup: never lifted (max lift 0.003 m)"
+    },
+    {
+      "task": "T3",
+      "seed": 100018,
+      "stage": "transport",
+      "why": "ketchup: lifted but ends 0.326 m from the goal"
+    },
+    {
+      "task": "T3",
+      "seed": 100019,
+      "stage": "grasp",
+      "why": "ketchup: never lifted (max lift 0.021 m, pushed 0.12 m)"
+    },
+    {
+      "task": "T3",
+      "seed": 100020,
+      "stage": "approach",
+      "why": "ketchup: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T3",
+      "seed": 100023,
+      "stage": "grasp",
+      "why": "ketchup: never lifted (max lift 0.009 m, pushed 0.10 m)"
+    },
+    {
+      "task": "T3",
+      "seed": 100027,
+      "stage": "grasp",
+      "why": "ketchup: never lifted (max lift 0.003 m)"
+    },
+    {
+      "task": "T3",
+      "seed": 100032,
+      "stage": "grasp",
+      "why": "ketchup: never lifted (max lift 0.021 m, pushed 0.18 m)"
+    },
+    {
+      "task": "T3",
+      "seed": 100033,
+      "stage": "transport",
+      "why": "ketchup: lifted but ends 0.270 m from the goal"
+    },
+    {
+      "task": "T3",
+      "seed": 100034,
+      "stage": "grasp",
+      "why": "ketchup: never lifted (max lift 0.013 m, pushed 0.07 m)"
+    },
+    {
+      "task": "T3",
+      "seed": 100036,
+      "stage": "grasp",
+      "why": "ketchup: never lifted (max lift 0.004 m, pushed 0.11 m)"
+    },
+    {
+      "task": "T3",
+      "seed": 100037,
+      "stage": "timeout",
+      "why": "ketchup placed; gripper not withdrawn"
+    },
+    {
+      "task": "T3",
+      "seed": 100038,
+      "stage": "transport",
+      "why": "ketchup: lifted but ends 0.328 m from the goal"
+    },
+    {
+      "task": "T3",
+      "seed": 100040,
+      "stage": "grasp",
+      "why": "ketchup: never lifted (max lift 0.006 m, pushed 0.04 m)"
+    },
+    {
+      "task": "T3",
+      "seed": 100041,
+      "stage": "grasp",
+      "why": "ketchup: never lifted (max lift 0.007 m, pushed 0.03 m)"
+    },
+    {
+      "task": "T3",
+      "seed": 100044,
+      "stage": "transport",
+      "why": "ketchup: lifted but ends 0.159 m from the goal"
+    },
+    {
+      "task": "T3",
+      "seed": 100046,
+      "stage": "grasp",
+      "why": "ketchup: never lifted (max lift 0.007 m, pushed 0.16 m)"
+    },
+    {
+      "task": "T3",
+      "seed": 100048,
+      "stage": "grasp",
+      "why": "ketchup: never lifted (max lift 0.002 m)"
+    },
+    {
+      "task": "T6",
+      "seed": 100032,
+      "stage": "place",
+      "why": "knob_center_joint ends at 0.334 (needs >= 0.350)"
+    },
+    {
+      "task": "T6",
+      "seed": 100035,
+      "stage": "place",
+      "why": "knob_center_joint ends at 0.236 (needs >= 0.350)"
+    },
+    {
+      "task": "T6",
+      "seed": 100043,
+      "stage": "place",
+      "why": "knob_center_joint ends at 0.225 (needs >= 0.350)"
+    },
+    {
+      "task": "T7",
+      "seed": 100000,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.012 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100001,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.000 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100002,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.018 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100003,
+      "stage": "approach",
+      "why": "bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T7",
+      "seed": 100004,
+      "stage": "approach",
+      "why": "bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T7",
+      "seed": 100005,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.000 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100007,
+      "stage": "approach",
+      "why": "bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T7",
+      "seed": 100008,
+      "stage": "transport",
+      "why": "bowl: lifted but ends 0.298 m from the goal"
+    },
+    {
+      "task": "T7",
+      "seed": 100009,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.000 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100011,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.009 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100013,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.000 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100014,
+      "stage": "approach",
+      "why": "bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T7",
+      "seed": 100015,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.060 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100016,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.019 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100017,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.003 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100019,
+      "stage": "approach",
+      "why": "bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T7",
+      "seed": 100020,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.063 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100021,
+      "stage": "approach",
+      "why": "bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T7",
+      "seed": 100022,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.012 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100023,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.000 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100024,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.030 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100025,
+      "stage": "grasp",
+      "why": "bowl: never lifted (max lift 0.007 m)"
+    },
+    {
+      "task": "T7",
+      "seed": 100026,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.011 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100028,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.005 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100029,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.021 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100031,
+      "stage": "approach",
+      "why": "bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T7",
+      "seed": 100032,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.000 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100033,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.000 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100035,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.000 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100037,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.000 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100038,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.008 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100039,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.035 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100040,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.000 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100041,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.029 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100042,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.006 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100043,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.000 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100045,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.006 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100046,
+      "stage": "approach",
+      "why": "bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T7",
+      "seed": 100047,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.000 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100048,
+      "stage": "place",
+      "why": "drawer: StorageFurniture136_Drawer001_joint ends at 0.000 (needs >= 0.069)"
+    },
+    {
+      "task": "T7",
+      "seed": 100049,
+      "stage": "grasp",
+      "why": "bowl: never lifted (max lift 0.019 m, pushed 0.04 m)"
+    },
+    {
+      "task": "T8",
+      "seed": 100000,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100001,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100002,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100003,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100004,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100005,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100006,
+      "stage": "place",
+      "why": "middle_bowl: 0.179 m from the goal (needs < 0.14)"
+    },
+    {
+      "task": "T8",
+      "seed": 100007,
+      "stage": "grasp",
+      "why": "middle_bowl: never lifted (max lift 0.011 m)"
+    },
+    {
+      "task": "T8",
+      "seed": 100008,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100009,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100010,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100011,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100012,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100013,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100014,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100015,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100016,
+      "stage": "grasp",
+      "why": "middle_bowl: never lifted (max lift 0.014 m, pushed 0.04 m)"
+    },
+    {
+      "task": "T8",
+      "seed": 100017,
+      "stage": "grasp",
+      "why": "middle_bowl: never lifted (max lift 0.014 m, pushed 0.05 m)"
+    },
+    {
+      "task": "T8",
+      "seed": 100018,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100019,
+      "stage": "grasp",
+      "why": "middle_bowl: never lifted (max lift 0.021 m, pushed 0.14 m)"
+    },
+    {
+      "task": "T8",
+      "seed": 100020,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100021,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100022,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100023,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100024,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100025,
+      "stage": "grasp",
+      "why": "middle_bowl: never lifted (max lift 0.009 m)"
+    },
+    {
+      "task": "T8",
+      "seed": 100026,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100027,
+      "stage": "grasp",
+      "why": "middle_bowl: never lifted (max lift 0.013 m, pushed 0.04 m)"
+    },
+    {
+      "task": "T8",
+      "seed": 100028,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100029,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100030,
+      "stage": "grasp",
+      "why": "middle_bowl: never lifted (max lift 0.010 m)"
+    },
+    {
+      "task": "T8",
+      "seed": 100031,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100032,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100033,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100034,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100035,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100036,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100037,
+      "stage": "grasp",
+      "why": "middle_bowl: never lifted (max lift 0.012 m)"
+    },
+    {
+      "task": "T8",
+      "seed": 100038,
+      "stage": "grasp",
+      "why": "middle_bowl: never lifted (max lift 0.013 m, pushed 0.04 m)"
+    },
+    {
+      "task": "T8",
+      "seed": 100039,
+      "stage": "grasp",
+      "why": "middle_bowl: never lifted (max lift 0.014 m, pushed 0.04 m)"
+    },
+    {
+      "task": "T8",
+      "seed": 100040,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100041,
+      "stage": "grasp",
+      "why": "middle_bowl: never lifted (max lift 0.014 m, pushed 0.04 m)"
+    },
+    {
+      "task": "T8",
+      "seed": 100042,
+      "stage": "grasp",
+      "why": "middle_bowl: never lifted (max lift 0.010 m)"
+    },
+    {
+      "task": "T8",
+      "seed": 100043,
+      "stage": "grasp",
+      "why": "middle_bowl: never lifted (max lift 0.011 m)"
+    },
+    {
+      "task": "T8",
+      "seed": 100044,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100045,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T8",
+      "seed": 100046,
+      "stage": "grasp",
+      "why": "middle_bowl: never lifted (max lift 0.009 m)"
+    },
+    {
+      "task": "T8",
+      "seed": 100047,
+      "stage": "grasp",
+      "why": "middle_bowl: never lifted (max lift 0.025 m, pushed 0.25 m)"
+    },
+    {
+      "task": "T8",
+      "seed": 100048,
+      "stage": "grasp",
+      "why": "middle_bowl: never lifted (max lift 0.010 m)"
+    },
+    {
+      "task": "T8",
+      "seed": 100049,
+      "stage": "approach",
+      "why": "middle_bowl: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T9",
+      "seed": 100000,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.072 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100001,
+      "stage": "transport",
+      "why": "bowl: lifted but ends 0.288 m from the goal"
+    },
+    {
+      "task": "T9",
+      "seed": 100002,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.067 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100006,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.065 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100008,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.062 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100009,
+      "stage": "transport",
+      "why": "bowl: lifted but ends 0.206 m from the goal"
+    },
+    {
+      "task": "T9",
+      "seed": 100010,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.015 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100011,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.066 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100012,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.097 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100014,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.001 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100015,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.017 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100016,
+      "stage": "transport",
+      "why": "bowl: lifted but ends 0.314 m from the goal"
+    },
+    {
+      "task": "T9",
+      "seed": 100017,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.074 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100018,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.066 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100020,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.066 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100022,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.073 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100024,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.070 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100026,
+      "stage": "transport",
+      "why": "bowl: lifted but ends 0.470 m from the goal"
+    },
+    {
+      "task": "T9",
+      "seed": 100027,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.073 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100028,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.068 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100030,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.012 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100031,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.073 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100034,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.007 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100035,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.060 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100036,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.066 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100037,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.021 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100041,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.061 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100042,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.067 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100043,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.064 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100045,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.067 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100048,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.062 (needs <= 0.001)"
+    },
+    {
+      "task": "T9",
+      "seed": 100049,
+      "stage": "place",
+      "why": "drawer close: StorageFurniture136_Drawer003_joint ends at 0.067 (needs <= 0.001)"
+    },
+    {
+      "task": "T10",
+      "seed": 100012,
+      "stage": "approach",
+      "why": "tomato_sauce: never reached (TCP > 0.08 m, object untouched)"
+    },
+    {
+      "task": "T10",
+      "seed": 100013,
+      "stage": "grasp",
+      "why": "alphabet_soup: never lifted (max lift 0.009 m, pushed 0.16 m)"
+    }
+  ]
+}
