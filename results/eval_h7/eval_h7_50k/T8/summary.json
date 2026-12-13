@@ -1,0 +1,19 @@
+{
+  "task": "T8",
+  "instruction": "Open the top drawer of the cabinet.",
+  "instruction_overridden": true,
+  "policy_path": "~/vla_lab_runs/smolvla_50k/checkpoints/050000/pretrained_model",
+  "episodes": 50,
+  "successes": 0,
+  "episodes_with_self_contact": 0,
+  "horizon_steps": 594,
+  "seeds": [
+    100000,
+    100049
+  ],
+  "wall_minutes": 41.5,
+  "videos": {
+    "success": null,
+    "failure": "T8_failure_seed100000.mp4"
+  }
+}

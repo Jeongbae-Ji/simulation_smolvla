@@ -76,6 +76,8 @@ done
 | `vla_lab/scripts/collect_oracle.py` | H2용 수정본. `--action-noise`, `--noise-corr`, `--noise-only-approach` 옵션 추가(기본값 0이면 원본과 동작이 같음). 원본 대비 변경은 `experiments/collect_oracle_dart.patch` |
 | `experiments/train_vision.py` | H6 래퍼: `train_smolvla.py`를 그대로 실행하되 비전 인코더만 학습 가능하게 하고, 메모리를 맞추려 gradient checkpointing 적용 |
 | `experiments/run_*.sh` | 각 실험의 학습 → 평가 파이프라인 (`run_eval_50k.sh` 최종 모델 평가, `run_expA.sh` H5, `run_seed2000.sh` seed 반복, `run_vision.sh` H6) |
+| `experiments/run_h7.sh`, `eval_smolvla_instruction.patch` | H7: T4 ↔ T8 지시문을 맞바꿔 평가(학습 없음). 패치는 `eval_smolvla.py`에 진단용 `--instruction` 옵션을 추가(안 주면 원본과 동작이 같음). 동작 분류는 `analysis/h7_behavior.py`, 결과는 `results/eval_h7/behavior.md` |
+| `experiments/train_vision_lr.py`, `run_vision_lr.sh` | H8(진행 중): H6과 같고 비전 인코더 학습률만 1e-5 |
 | `experiments/measure_vram.sh` | 최종 모델 설정의 학습·평가 최대 VRAM을 nvidia-smi로 측정 |
 | `analysis/` | 실패 분석 스크립트 (잡는 위치 `grasp_offset_ckpt.py`, 서랍 당기기 `pull3.py`, 10개 task 짝 비교 `paired10.py`, 그리퍼 닫는 위치 `first_close.py`, 문 각도 `t5_door.py` 등) |
 | `results/` | 조건별 평가 결과(`results.json`)와 실패 단계 분류(`failure_analysis.*`) |

@@ -1,0 +1,29 @@
+--- a/vla_lab/scripts/eval_smolvla.py	2026-12-13 15:32:55.042237385 +0900
++++ b/vla_lab/scripts/eval_smolvla.py	2026-12-13 15:32:55.051641098 +0900
+@@ -29,6 +29,8 @@
+ p.add_argument("--device", default="cuda")
+ p.add_argument("--no-video", action="store_true", help="do not keep one success and one failure video")
+ p.add_argument("--n-action-steps", type=int, help="execute this many actions of each 50-step chunk before re-planning (default: checkpoint config)")
++p.add_argument("--instruction", help="diagnostic only: give the policy this text instead of the task's own instruction "
++               "(success is still judged on the original task)")
+ a = p.parse_args()
+ 
+ seeds = json.loads((a.seeds_dir / f"{a.task}.json").read_text())["seeds"][: a.episodes]
+@@ -50,7 +52,7 @@
+ from video import Mp4Writer
+ 
+ env = sim_env.TaskEnv(app, a.task, front_video_size=None if a.no_video else (960, 540))
+-instruction = env.meta["Language Instruction"]
++instruction = a.instruction or env.meta["Language Instruction"]
+ arm_idx, _ = R._idx(env.names)
+ t_load = time.monotonic()
+ policy = SmolVLAPolicy.from_pretrained(str(a.policy_path))
+@@ -157,7 +159,7 @@
+     print(f"[{a.task}] episode {i + 1}/{len(seeds)} seed {seed}: {'SUCCESS' if success else 'fail'} "
+           f"({steps} steps, {wall:.0f} s) | {done}/{i + 1}", flush=True)
+ 
+-summary = {"task": a.task, "instruction": instruction, "policy_path": str(a.policy_path), "episodes": len(results),
++summary = {"task": a.task, "instruction": instruction, "instruction_overridden": bool(a.instruction), "policy_path": str(a.policy_path), "episodes": len(results),
+            "successes": sum(r["success"] for r in results),
+            "episodes_with_self_contact": sum(bool(r["self_contact_frames"]) for r in results), "horizon_steps": horizon, "seeds": [seeds[0], seeds[-1]],
+            "wall_minutes": round((time.monotonic() - t_all) / 60, 1), "videos": kept}
