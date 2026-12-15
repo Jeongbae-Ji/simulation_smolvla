@@ -3,29 +3,38 @@
 [최종 모델]
 - SmolVLA (lerobot/smolvla_base에서 시작), 오라클 시범 500개(task당 50개), 50,000 step 학습, 학습 seed 1000
 - 사용 체크포인트: 마지막 체크포인트 050000
-- 업로드 위치 (Hugging Face Hub): https://huggingface.co/jibaejeong/rby1-smolvla-50k
+- 업로드 위치 (Hugging Face Hub, 공개): https://huggingface.co/jibaejeong/rby1-smolvla-50k
   저장소 최상위에 pretrained_model 폴더의 내용(config.json, model.safetensors 등 7개 파일)이 그대로 들어 있습니다.
 
-[1] 가중치 받기 (lerobot-arena 환경에서 실행)
+[실행 방법]
+아래 두 명령어를 lightwheel_rby1_transfer 폴더 안에서, 실습 환경(lerobot-arena)을 활성화한 상태로 실행합니다.
+경로가 모두 현재 폴더 기준이라, lightwheel_rby1_transfer 폴더가 어디에 있어도 그대로 실행됩니다.
 
-hf download jibaejeong/rby1-smolvla-50k --local-dir ~/vla_lab_runs/smolvla_50k/checkpoints/050000/pretrained_model
+1) 가중치 받기 (약 900MB)
 
-[2] 평가 (lightwheel_rby1_transfer 폴더에서 실행, T1~T10 각 50회, seed 100000~100049)
+hf download jibaejeong/rby1-smolvla-50k --local-dir ./team1_smolvla_50k
 
-cd ~/lightwheel_rby1_transfer
-./vla_lab/eval_smolvla.sh --policy-path ~/vla_lab_runs/smolvla_50k/checkpoints/050000/pretrained_model --output ~/vla_lab_runs/eval_team1_final
+2) 평가 (T1~T10 각 50회)
+
+./vla_lab/eval_smolvla.sh --policy-path ./team1_smolvla_50k --output ./eval_team1_final
 
 [추론 설정]
-- 바꾼 추론 설정 없음. 위 명령어에 추가 옵션이 없는 것이 맞습니다.
+- 바꾼 추론 설정 없음. 위 평가 명령어에 추가 옵션이 없는 것이 맞습니다.
 - 체크포인트 config.json 기본값 그대로 사용: chunk_size 50, n_action_steps 50, num_steps 10
-- 평가 스크립트(eval_smolvla.sh, eval_smolvla.py), 평가 seed, 성공 판정은 배포본 그대로입니다.
+- 평가 스크립트, 평가 seed, 성공 판정은 배포본 그대로 사용합니다.
 
 [경로 확인]
-- --policy-path 의 경로는 [1]에서 --local-dir 로 받은 폴더와 같습니다.
-- 다른 위치에 받으려면 두 명령어의 경로를 같은 값으로 바꾸면 됩니다. 예:
-  hf download jibaejeong/rby1-smolvla-50k --local-dir ./rby1-smolvla-50k
-  ./vla_lab/eval_smolvla.sh --policy-path ./rby1-smolvla-50k --output ./eval_team1_final
+- --policy-path 의 ./team1_smolvla_50k 는 1)에서 --local-dir 로 받은 폴더와 같은 경로입니다.
+- 받은 폴더 바로 아래에 config.json 과 model.safetensors 가 있어야 합니다.
+- 다른 위치에 받아도 됩니다. 그 경우 --policy-path 에 그 폴더 경로를 넣으면 됩니다.
 
-[참고: 우리 측 결과]
+[hf 명령이 없을 때]
+같은 환경의 아래 명령 중 하나로 받을 수 있습니다.
+
+huggingface-cli download jibaejeong/rby1-smolvla-50k --local-dir ./team1_smolvla_50k
+
+python -c "from huggingface_hub import snapshot_download; snapshot_download('jibaejeong/rby1-smolvla-50k', local_dir='./team1_smolvla_50k')"
+
+[참고: 우리 측 결과 (공개 평가 seed 100000~100049)]
 - 평균 성공률 73.2 ± 24.6% (task 10개 성공률의 평균 ± 표준편차, 합계 366/500)
 - 최대 VRAM (nvidia-smi, GPU 전체): 학습 7,431MiB · 평가 5,662MiB
